@@ -4,8 +4,8 @@
   "description": "Face Reconition from Video using face-api.js",
   "main": "app.js",
   "scripts": {
-    "start": "node src/app.js",
-    "dev": "nodemon src/app.js -L -e js,html",
+    "start": "node init && node src/app.js",
+    "dev": "node init && nodemon src/app.js -L -e js,html",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "Prashant Kumar",

@@ -9,6 +9,8 @@ from pyzbar.pyzbar import decode
 
 
 
+import utils.transport
+import utils.session
 app=Flask(__name__)
 camera = cv2.VideoCapture(0)
 # Load a sample picture and learn how to recognize it.
